@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+edgar_cache/
+HW4_handout.md
+SUBMISSION.md
+check_tables.py
